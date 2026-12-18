@@ -97,7 +97,9 @@ pin-project-lite = "0.2.15"
 proc-macro2 = "1.0.101"
 quote = "1.0.37"
 rayon = "1.10.0"
-rxrust = "1.0.0-rc.4"
+# Later 1.0.0 release candidates change the observable types used by `ribir_core`,
+# so keep the version that this workspace is built against.
+rxrust = "=1.0.0-rc.4"
 scoped_threadpool = "0.1.9"
 rclite = "0.4.1"
 serde = "1.0"
